@@ -1,0 +1,24 @@
+.dashboard-card {
+  background: #ffffff;
+  border-radius: 15px;
+  padding: 30px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.1);
+  border: 1px solid #eee;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+  background: linear-gradient(135deg, #f8f9fa, #e9ecef);
+}
+
+.dashboard-card h5 {
+  font-weight: 600;
+  color: #333;
+}
+
+body {
+  background-color: #f5f7fa;
+}

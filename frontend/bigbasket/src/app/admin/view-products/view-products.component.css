@@ -1,0 +1,48 @@
+
+.page-container {
+  max-width: 1200px;
+  margin: 0 auto; /* centers everything */
+}
+
+.header-row {
+  display: flex;
+  justify-content: space-between; /* 🔥 pushes button right */
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+/* Button */
+
+
+
+/* Wrapper */
+.table-wrapper {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Align button to right (above Action column) */
+.action-header {
+  display: flex;
+  justify-content: flex-end;
+  margin-bottom: 10px;
+}
+
+/* 🔥 COLORFUL BUTTON */
+.dashboard-btn {
+  background: linear-gradient(45deg, #ff416c, #ff4b2b, #ffcc00);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: bold;
+  font-size: 14px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+  transition: 0.3s;
+}
+
+/* Hover Effect */
+.dashboard-btn:hover {
+  transform: scale(1.08);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+}

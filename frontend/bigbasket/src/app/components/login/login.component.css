@@ -1,0 +1,17 @@
+.login-bg {
+  height: 100vh;
+  background: linear-gradient(to right, #667eea, #764ba2);
+}
+
+.login-card {
+  width: 350px;
+  border-radius: 15px;
+}
+
+input {
+  border-radius: 10px;
+}
+
+button {
+  border-radius: 10px;
+}

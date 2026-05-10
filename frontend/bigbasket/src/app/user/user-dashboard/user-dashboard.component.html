@@ -1,0 +1,24 @@
+<h2 class="title">User Dashboard</h2>
+
+<div class="dashboard-container">
+
+  <div class="dashboard-card" (click)="goToProducts()">
+    <span class="icon">🛒</span>
+    <span>Products</span>
+  </div>
+
+  <div class="dashboard-card" (click)="goToCart()">
+    <span class="icon">🧺</span>
+    <span>Cart</span>
+  </div>
+
+  <div class="dashboard-card" (click)="goToOrders()">
+    <span class="icon">📦</span>
+    <span>Orders</span>
+  </div>
+
+  <button class="btn btn-danger" (click)="logout()">
+    Logout
+  </button>
+
+</div>

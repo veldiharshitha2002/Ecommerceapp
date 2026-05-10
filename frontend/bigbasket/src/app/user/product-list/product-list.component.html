@@ -1,0 +1,45 @@
+<!-- NAVBAR -->
+<div class="navbar">
+
+  <h2>BigBasket</h2>
+
+  <div class="nav-right">
+
+    <!-- Cart Icon -->
+    <span class="cart-icon" (click)="goToCart()">
+       🛒
+    </span>
+
+    <!-- Orders Button -->
+    <button (click)="goToOrders()">My Orders</button>
+
+     <!-- ✅ Logout Button -->
+    <button class="btn btn-danger" (click)="logout()">
+      Logout
+    </button>
+
+  </div>
+
+</div>
+
+
+<!-- PRODUCTS -->
+<div class="products">
+
+  <div class="card" *ngFor="let p of products">
+
+    <img [src]="'http://localhost:8085/uploads/' + p.imageUrl" />
+
+    <h3>{{ p.name }}</h3>
+
+    <p>{{ p.description }}</p>
+
+    <p><b>Category:</b> {{ p.category }}</p>
+
+    <p><b>₹ {{ p.price }}</b></p>
+
+    <button (click)="addToCart(p)">Add to Cart</button>
+
+  </div>
+
+</div>

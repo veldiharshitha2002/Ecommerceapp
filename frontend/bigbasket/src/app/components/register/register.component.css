@@ -1,0 +1,17 @@
+.register-bg {
+  height: 100vh;
+  background: linear-gradient(to right, #43cea2, #185a9d);
+}
+
+.register-card {
+  width: 400px;
+  border-radius: 15px;
+}
+
+input, select {
+  border-radius: 10px;
+}
+
+button {
+  border-radius: 10px;
+}

@@ -1,0 +1,71 @@
+<div class="container mt-4">
+
+  <h2 class="text-center mb-4">🧾 Admin Orders</h2>
+
+  <div class="d-flex justify-content-end mb-3">
+    <button class="dashboard-btn" (click)="goToAdminDashboard()">
+      ⬅ Dashboard
+    </button>
+  </div>
+
+  <table class="table table-bordered table-hover shadow">
+
+    <thead class="table-dark text-center">
+      <tr>
+        <th>Order ID</th>
+        <th>User</th>
+        <th>Total</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+
+    <tbody class="text-center">
+
+      <!-- ✅ FIX: use order consistently -->
+      <tr *ngFor="let order of pagedOrders">
+        <td>{{ order.orderId }}</td>
+        <td>{{ order.userName }}</td>
+        <td>₹ {{ order.totalAmount }}</td>
+
+        <td>
+          <span class="badge bg-warning" *ngIf="order.status === 'PENDING'">PENDING</span>
+          <span class="badge bg-success" *ngIf="order.status === 'ACCEPTED'">ACCEPTED</span>
+          <span class="badge bg-danger" *ngIf="order.status === 'REJECTED'">REJECTED</span>
+        </td>
+
+        <td *ngIf="order.status === 'PENDING'">
+          <button class="btn btn-success btn-sm me-2"
+            (click)="updateStatus(order.orderId, 'ACCEPTED')">
+            Accept
+          </button>
+
+          <button class="btn btn-danger btn-sm"
+            (click)="updateStatus(order.orderId, 'REJECTED')">
+            Reject
+          </button>
+        </td>
+
+      </tr>
+
+    </tbody>
+  </table>
+
+  <!-- ✅ PAGINATION -->
+  <div class="pagination text-center mt-3">
+    <button class="btn btn-secondary me-2"
+            (click)="prevPage()"
+            [disabled]="currentPage === 1">
+      ⬅ Prev
+    </button>
+
+    <span class="fw-bold">Page {{ currentPage }}</span>
+
+    <button class="btn btn-secondary ms-2"
+            (click)="nextPage()"
+            [disabled]="currentPage * itemsPerPage >= orders.length">
+      Next ➡
+    </button>
+  </div>
+
+</div>

@@ -1,0 +1,27 @@
+.landing-container {
+  height: 100vh;
+  background: url('https://images.unsplash.com/photo-1607082349566-187342175e2f') no-repeat center center/cover;
+}
+
+.overlay {
+  height: 100%;
+  width: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.content {
+  color: white;
+}
+
+.title {
+  font-size: 50px;
+  font-weight: bold;
+}
+
+.subtitle {
+  font-size: 20px;
+  margin-top: 10px;
+}

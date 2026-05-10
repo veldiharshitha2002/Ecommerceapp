@@ -1,0 +1,32 @@
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #343a40;
+  color: white;
+  padding: 15px 30px;
+}
+
+.logo {
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.nav-right {
+  display: flex;
+  gap: 20px;
+  align-items: center;
+}
+
+.cart {
+  font-size: 24px;
+  cursor: pointer;
+}
+
+button {
+  padding: 6px 12px;
+  border: none;
+  background: #ffc107;
+  border-radius: 5px;
+  cursor: pointer;
+}

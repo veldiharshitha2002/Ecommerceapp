@@ -1,0 +1,67 @@
+.table-row:hover {
+  background-color: #f8f9fa;
+  transform: scale(1.01);
+  transition: 0.2s;
+}
+
+h2 {
+  color: #2c3e50;
+}
+
+/* 🔥 Dashboard Button */
+.dashboard-btn {
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  color: white;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 25px;
+  font-weight: 600;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.2);
+  transition: all 0.3s ease;
+}
+
+.dashboard-btn:hover {
+  transform: scale(1.08);
+}
+
+/* 🔥 Pagination */
+.pagination-container {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.pagination-container button {
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  background: #f1f1f1;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.pagination-container button:hover {
+  background: #007bff;
+  color: white;
+}
+
+.pagination-container button.active {
+  background: linear-gradient(45deg, #ff6a00, #ee0979);
+  color: white;
+  font-weight: bold;
+}
+
+.pagination-container button:disabled {
+  background: #ccc;
+}
+
+/* 🔥 Edit Box */
+.edit-box {
+  margin-top: 20px;
+  padding: 20px;
+  background: #f8f9fa;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+  max-width: 400px;
+}

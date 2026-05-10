@@ -1,0 +1,40 @@
+<h2>My Cart</h2>
+
+<table border="1" width="100%" cellpadding="10">
+  <tr>
+    <th>Image</th>
+    <th>Product</th>
+    <th>Price</th>
+    <th>Qty</th>
+    <th>Action</th>
+  </tr>
+
+  <tr *ngFor="let item of cartItems">
+    <td>
+      <img 
+        [src]="'http://localhost:8085/uploads/' + item.product?.imageUrl"
+        width="80"
+      />
+    </td>
+
+    <td>{{ item.product?.name }}</td>
+    <td>₹ {{ item.product?.price }}</td>
+
+    <!-- ✅ Quantity with buttons -->
+    <td>
+      <button (click)="decreaseQty(item)" [disabled]="item.quantity === 1">-</button>
+      {{ item.quantity }}
+      <button (click)="increaseQty(item)">+</button>
+    </td>
+
+    <!-- ✅ Delete -->
+    <td>
+      <button (click)="deleteItem(item.id)">Delete</button>
+    </td>
+  </tr>
+</table>
+
+<h2>Total: ₹ {{ getTotalPrice() }}</h2>
+<br>
+
+<button (click)="placeOrder()">Place Order</button>
